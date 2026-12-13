@@ -1,6 +1,7 @@
-Hi there 👋 
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Jeroen: EUV Source Plasma Controls at ASML. Swift, Python, C++."/>
+</p>
 
-I'm Jeroen, I'm a fulltime employee at ASML
-
-- 🔭 I’m currently working as a Plasma controls software development and integrations engineer.
-- ⚡ Fun fact: I love to travel and surf(not on the web ;).
+<p align="center">
+  <sub>Tin droplets, three laser pulses, plasma, 13.5 nm light. That's roughly what my code keeps in line, all day long.</sub>
+</p>

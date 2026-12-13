@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-label="Jeroen: EUV Source Plasma Controls at ASML. Swift, Python, C++.">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#131a28" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="plasma">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".25" stop-color="#e9d5ff"/>
+      <stop offset=".55" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mirror" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity=".2"/>
+      <stop offset=".5" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity=".2"/>
+    </linearGradient>
+    <radialGradient id="emit">
+      <stop offset="0" stop-color="#e9d5ff" stop-opacity=".9"/>
+      <stop offset=".35" stop-color="#a78bfa" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="vessel"><path d="M205 95C150 100 140 150 140 200C140 250 150 300 205 305L396 206V194Z"/></clipPath>
+    <linearGradient id="cone" gradientUnits="userSpaceOnUse" x1="170" y1="0" x2="400" y2="0">
+      <stop offset="0" stop-color="#818cf8" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#e9d5ff" stop-opacity=".95"/>
+    </linearGradient>
+    <linearGradient id="bandfade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".6" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="sweep" maskUnits="userSpaceOnUse" x="0" y="36" width="430" height="304">
+      <rect x="120" y="60" width="90" height="280" fill="url(#bandfade)" class="band"/>
+    </mask>
+    <clipPath id="frame"><rect width="900" height="400" rx="14"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .fx { transform-box: fill-box; transform-origin: center; }
+    .stream { animation: stream 1.2s linear infinite; }
+    .first { animation: appear 1.2s linear infinite; }
+    .target { animation: target 1.2s linear infinite; }
+    .pancake { animation: pancake 1.2s ease-out infinite; }
+    .mist { animation: mist 1.2s ease-out infinite; }
+    .plasma { animation: burst 1.2s ease-out infinite; }
+    .ring1 { animation: ring1 1.2s ease-out infinite; }
+    .ring2 { animation: ring2 1.2s ease-out infinite; }
+    .pp1 { animation: pp1 1.2s linear infinite; }
+    .pp2 { animation: pp2 1.2s linear infinite; }
+    .mp, .pulse { animation: mp 1.2s linear infinite; }
+    .emit { animation: emit 1.2s ease-out infinite; }
+    .band { animation: band 1.2s linear infinite; }
+    .focus { animation: focus 1.2s ease-out infinite; }
+    .blink { animation: blink 1s steps(1) infinite; }
+    .line { opacity: 0; animation: type .5s ease-out forwards; }
+    @keyframes stream { from { transform: translateY(0) } to { transform: translateY(30px) } }
+    @keyframes appear { 0% { opacity: 0 } 40%, 100% { opacity: 1 } }
+    @keyframes target { 0% { opacity: 1 } 4%, 100% { opacity: 0 } }
+    @keyframes pancake { 0% { opacity: 0; transform: scale(.6) } 4% { opacity: 1 } 24% { opacity: 1; transform: scale(1) } 28%, 100% { opacity: 0; transform: scale(1) } }
+    @keyframes mist { 0%, 25% { opacity: 0; transform: scale(.5) } 30% { opacity: .7 } 49% { opacity: .7; transform: scale(1.6) } 52%, 100% { opacity: 0; transform: scale(1.6) } }
+    @keyframes burst { 0%, 50% { transform: scale(.15); opacity: 0 } 51% { transform: scale(.15); opacity: 1 } 85%, 100% { transform: scale(1.3); opacity: 0 } }
+    @keyframes ring1 { 0%, 50% { transform: scale(.2); opacity: 0 } 51% { transform: scale(.2); opacity: .9 } 85%, 100% { transform: scale(2.6); opacity: 0 } }
+    @keyframes ring2 { 0%, 50% { transform: scale(.2); opacity: 0 } 51% { transform: scale(.2); opacity: .5 } 100% { transform: scale(4); opacity: 0 } }
+    @keyframes pp1 { 0% { opacity: 1 } 6%, 100% { opacity: 0 } }
+    @keyframes pp2 { 0%, 24% { opacity: 0 } 25% { opacity: 1 } 31%, 100% { opacity: 0 } }
+    @keyframes mp { 0%, 49% { opacity: 0 } 50% { opacity: 1 } 58%, 100% { opacity: 0 } }
+    @keyframes emit { 0%, 51% { opacity: 0; transform: scale(.05) } 53% { opacity: 1 } 75%, 100% { opacity: 0; transform: scale(1) } }
+    @keyframes band { 0%, 56% { transform: translateX(0); opacity: 0 } 61% { opacity: 1 } 88% { transform: translateX(230px); opacity: 1 } 93%, 100% { transform: translateX(230px); opacity: 0 } }
+    @keyframes focus { 0%, 78% { transform: scale(1); opacity: .6 } 88% { transform: scale(2.6); opacity: 1 } 100% { transform: scale(1); opacity: .6 } }
+    @keyframes blink { 50% { opacity: 0 } }
+    @keyframes type { from { opacity: 0; transform: translateX(-6px) } to { opacity: 1; transform: none } }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="900" height="400" fill="#0a0e17"/>
+    <rect y="36" width="430" height="304" fill="url(#grid)"/>
+
+    <!-- header -->
+    <rect width="900" height="36" fill="#0f1522"/>
+    <text x="20" y="23" font-size="11" fill="#64748b" letter-spacing="2">EUV SOURCE // OPERATOR: JEROEN</text>
+    <circle cx="690" cy="18" r="4" fill="#22c55e" class="blink"/>
+    <text x="880" y="23" font-size="11" fill="#64748b" letter-spacing="2" text-anchor="end">ONLINE · EINDHOVEN NL</text>
+    <path d="M0 36.5H900M0 340.5H900M430.5 36V340" stroke="#1e293b"/>
+
+    <!-- source vessel -->
+    <path d="M205 95C150 100 140 150 140 200C140 250 150 300 205 305L396 206V194Z" fill="#0d1320" fill-opacity=".85" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+
+    <!-- collector mirror + light to intermediate focus -->
+    <path d="M212.5 116.9A145 117.5 0 0 0 212.5 283.1" fill="none" stroke="url(#mirror)" stroke-width="4" stroke-linecap="round"/>
+    <g clip-path="url(#vessel)"><circle cx="230" cy="200" r="220" fill="url(#emit)" class="fx emit"/></g>
+    <path d="M212.5 116.9A145 117.5 0 0 0 212.5 283.1L400 200Z" fill="url(#cone)" mask="url(#sweep)"/>
+    <circle cx="400" cy="200" r="3" fill="#818cf8" class="fx focus"/>
+    <text x="400" y="252" font-size="10" fill="#818cf8" text-anchor="end">13.5 nm → IF</text>
+
+    <!-- 3 lasers: two pre-pulses + main pulse on one beam path -->
+    <g fill="#1e293b" stroke="#334155">
+      <rect x="20" y="168" width="22" height="16" rx="3"/>
+      <rect x="20" y="192" width="22" height="16" rx="3"/>
+      <rect x="20" y="216" width="22" height="16" rx="3"/>
+    </g>
+    <path d="M42 176L70 200M42 200H70M42 224L70 200M70 200H226" fill="none" stroke="#ef4444" stroke-opacity=".2" stroke-width="2"/>
+    <path d="M42 176L70 200H226" fill="none" stroke="#fbbf24" stroke-width="2" class="pp1"/>
+    <path d="M42 200H226" fill="none" stroke="#fb923c" stroke-width="2.5" class="pp2"/>
+    <path d="M42 224L70 200H226" fill="none" stroke="#f87171" stroke-width="3.5" class="mp"/>
+    <text x="20" y="250" font-size="10"><tspan fill="#fbbf24">PP1</tspan><tspan fill="#64748b"> · </tspan><tspan fill="#fb923c">PP2</tspan><tspan fill="#64748b"> · </tspan><tspan fill="#f87171">MP</tspan></text>
+
+    <!-- tin droplet stream -->
+    <g fill="#1e293b" stroke="#334155">
+      <rect x="221" y="86" width="18" height="20" rx="3"/>
+      <rect x="221" y="290" width="18" height="20" rx="3"/>
+    </g>
+    <text x="246" y="94" font-size="10" fill="#94a3b8">droplet generator</text>
+    <text x="246" y="312" font-size="10" fill="#94a3b8">tin catcher</text>
+    <g class="stream" fill="#cbd5e1">
+      <circle cx="230" cy="110" r="4" class="first"/>
+      <circle cx="230" cy="140" r="4"/>
+      <circle cx="230" cy="170" r="4"/>
+    </g>
+
+    <!-- plasma -->
+    <circle cx="230" cy="200" r="7" fill="#a78bfa" opacity=".25"/>
+    <circle cx="230" cy="200" r="4" fill="#cbd5e1" class="target"/>
+    <ellipse cx="230" cy="200" rx="2.5" ry="8" fill="#cbd5e1" class="fx pancake"/>
+    <ellipse cx="230" cy="200" rx="5" ry="14" fill="#94a3b8" class="fx mist"/>
+    <g clip-path="url(#vessel)">
+      <circle cx="230" cy="200" r="40" fill="none" stroke="#818cf8" stroke-width="1.5" class="fx ring1"/>
+      <circle cx="230" cy="200" r="40" fill="none" stroke="#c4b5fd" stroke-width="1" class="fx ring2"/>
+    </g>
+    <circle cx="230" cy="200" r="30" fill="url(#plasma)" class="fx plasma"/>
+
+    <!-- readout -->
+    <g font-size="13">
+      <text x="460" y="72" class="line" style="animation-delay:.2s"><tspan fill="#22c55e">$</tspan><tspan fill="#38bdf8"> whoami</tspan></text>
+      <text x="460" y="108" font-size="28" font-weight="700" fill="#f8fafc" class="line" style="animation-delay:.5s">Jeroen</text>
+      <text x="460" y="132" fill="#94a3b8" class="line" style="animation-delay:.7s">EUV Source Plasma Controls @ ASML</text>
+      <g class="line" style="animation-delay:1.0s"><text x="460" y="172" fill="#64748b">WORK</text><text x="560" y="172" fill="#e2e8f0">making stable EUV plasma</text></g>
+      <g class="line" style="animation-delay:1.2s"><text x="460" y="198" fill="#64748b">CODE</text><text x="560" y="198" fill="#e2e8f0">Swift · Python · C++</text></g>
+      <g class="line" style="animation-delay:1.4s"><text x="460" y="224" fill="#64748b">BUILDS</text><text x="560" y="224" fill="#e2e8f0">Swift products · Databricks research</text></g>
+      <g class="line" style="animation-delay:1.6s"><text x="460" y="250" fill="#64748b">OFFLINE</text><text x="560" y="250" fill="#e2e8f0">surfing · travelling</text></g>
+      <g class="line" style="animation-delay:1.9s"><text x="460" y="288" fill="#22c55e">$</text><rect x="474" y="277" width="8" height="14" fill="#38bdf8" class="blink"/></g>
+    </g>
+
+    <!-- telemetry -->
+    <rect y="341" width="900" height="59" fill="#0f1522"/>
+    <path d="M225.5 352V390M450.5 352V390M675.5 352V390" stroke="#1e293b"/>
+    <g font-size="10" fill="#64748b" letter-spacing="1.5">
+      <text x="24" y="363">WAVELENGTH</text>
+      <text x="249" y="363">DROPLET RATE</text>
+      <text x="474" y="363">LASER</text>
+      <text x="699" y="363">COFFEE LEVEL</text>
+    </g>
+    <g font-size="15" fill="#e2e8f0">
+      <text x="24" y="386">13.5 nm</text>
+      <text x="249" y="386">62.5 kHz</text>
+      <circle cx="479" cy="381" r="4" fill="#f87171" class="pulse"/>
+      <text x="491" y="386">firing</text>
+    </g>
+    <g fill="#38bdf8">
+      <rect x="699" y="374" width="14" height="14" rx="2"/>
+      <rect x="717" y="374" width="14" height="14" rx="2"/>
+      <rect x="735" y="374" width="14" height="14" rx="2"/>
+      <rect x="753" y="374" width="14" height="14" rx="2" class="blink"/>
+      <rect x="771" y="374" width="14" height="14" rx="2" fill="#1e293b"/>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="899" height="399" rx="14" fill="none" stroke="#1e293b"/>
+</svg>
